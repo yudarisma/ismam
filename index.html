@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wayou</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="#" class="logo">Wayou</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Buka menu">☰</button>
+    <nav id="nav">
+      <ul> 
+        <a href="#home">Beranda</a></li>
+        <a href="#products">Produk</a></li>
+        <a href="#about">Tentang</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="Banner" id="home">
+      <div>
+        <h1>Belanja mudah, murah, aman, dan sampai tepat waktu</h1>
+        <p>Ingin belanja dengan mudah? Yuk Belanjalah di wayou yang selalu ada</p>
+        <a href="#products" class="btn">Katalog produk</a>
+      </div>
+      </div>
+    </div>
+
+    <section id="products">
+      <div class="section-head">
+        <h2>Katalog Produk</h2>
+        <div class="controls">
+          <input id="search" type="search" placeholder="Cari produk" aria-label="Cari produk">
+          <select id="category" aria-label="Kategori">
+            <option value="">Semua kategori</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="grid" class="grid"></div>
+      <div class="more">
+        <button id="moreBtn" class="btn" hidden>Muat lebih banyak</button>
+      </div>
+    </section>
+  </main>
+  
+  <footer class="footer" id="about">
+    <div class="footer-container">
+
+      <div>
+        <h4>Perusahaan</h4>
+        <ul>
+          <li><a href="#home">Beranda</a></li>
+          <li><a href="#products">Katalog Produk</a></li>
+          <li><a href="#about">Tentang Kami</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Produk</h4>
+        <ul>
+          <li><a href="#products">Groceries &amp; Kitchen-accessories</a></li>
+          <li><a href="#products">Smarthphone</a></li>
+          <li><a href="#products">Laptop</a></li>
+          <li><a href="#products">Furniture</a></li>
+          <li><a href="#products">Beuty &amp; Skincare</a></li>
+          <li><a href="#products">Parfum</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>DEPOK</h4>
+        <p>Jl. Entong Kucing, Kel.Sukamaju, Kec.Cilodong, Kota Depok,<br>Jawa Barat, Indonesia</p>
+        <ul>
+          <li><a>+62 858-9113-5160</a></li>
+          <li><a>nopalkayy@gmail.com</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <p class="footer-copyright">&copy; 2026 wayou. Semua milik kita.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
